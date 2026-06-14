@@ -60,6 +60,12 @@ android {
         buildConfig = true
     }
 
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
+
     dependenciesInfo {
         // Disables dependency metadata when building APKs
         includeInApk = false
@@ -100,4 +106,8 @@ dependencies {
     implementation 'com.squareup.okhttp3:okhttp:5.3.2'
     // Billing
     fullImplementation 'com.android.billingclient:billing:9.0.0'
+    // Testing
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.13'
+    testImplementation 'org.mockito:mockito-core:5.11.0'
 }
