@@ -100,4 +100,9 @@ dependencies {
     implementation 'com.squareup.okhttp3:okhttp:5.3.2'
     // Billing
     fullImplementation 'com.android.billingclient:billing:9.0.0'
+    // Test
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+    testImplementation 'androidx.test:core:1.6.1'
+    testImplementation 'androidx.test.ext:junit:1.2.1'
 }
