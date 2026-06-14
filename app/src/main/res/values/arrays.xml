@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="donation_google_catalog_values">
+        <item>0,50 €</item>
+        <item>1,00 €</item>
+        <item>1,50 €</item>
+    </string-array>
+    <string-array name="google_products">
+        <item>radio_upnp.donation.1</item>
+        <item>radio_upnp.donation.2</item>
+        <item>radio_upnp.donation.3</item>
+    </string-array>
+    <string-array name="bitrates_array">
+        <item>64</item>
+        <item>128</item>
+        <item>192</item>
+        <item>256</item>
+        <item>320</item>
+    </string-array>
+</resources>

@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_upnp"
+        android:title="@string/title_dlna"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_cast"
+        android:title="@string/title_cast"
+        app:actionProviderClass="androidx.mediarouter.app.MediaRouteActionProvider"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_preferred"
+        android:icon="@drawable/ic_star_white_24dp"
+        android:title="@string/title_preferred"
+        app:showAsAction="always" />
+
+</menu>

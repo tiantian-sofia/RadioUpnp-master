@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/row_playlist_date_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/app_horizontal_margin"
+        android:textAllCaps="true"
+        android:textColor="?android:attr/textColorHighlight" />
+
+    <TextView
+        android:id="@+id/row_playlist_information_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/app_horizontal_margin"
+        android:textStyle="bold" />
+
+</LinearLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Preferences -->
+    <string name="key_first_start" translatable="false">key_first_start</string>
+    <string name="key_theme" translatable="false">key_theme</string>
+    <string name="key_layout" translatable="false">key_layout</string>
+    <string name="key_preferred_radios" translatable="false">key_preferred_radios</string>
+    <string name="key_selected_device" translatable="false">key_selected_device</string>
+    <string name="key_radio_icon_file" translatable="false">key_radio_icon_file</string>
+    <string name="key_radio_index" translatable="false">key_radio_index</string>
+    <string name="key_current_fragment" translatable="false">key_current_fragment</string>
+    <string name="key_country" translatable="false">key_country</string>
+    <string name="key_radio_tag" translatable="false">key_radio_tag</string>
+    <string name="key_bitrate" translatable="false">key_bitrate</string>
+    <string name="key_mime_type" translatable="false">key_mime_type</string>
+    <string name="key_last_played_radio" translatable="false">key_last_played_radio</string>
+    <string name="key_alarm_radio" translatable="false">key_alarm_radio</string>
+    <string name="key_alarm_hour" translatable="false">key_alarm_hour</string>
+    <string name="key_alarm_minute" translatable="false">key_alarm_minute</string>
+    <string name="key_sleep" translatable="false">key_sleep</string>
+    <string name="key_sleep_set" translatable="false">key_sleep_set</string>
+    <string name="key_radio_long_press_got_it" translatable="false">key_radio_long_press_got_it</string>
+    <string name="key_play_long_press_got_it" translatable="false">key_play_long_press_got_it</string>
+    <string name="key_dlna_enable_got_it" translatable="false">key_dlna_enable_got_it</string>
+    <string name="key_preferred_radios_got_it" translatable="false">key_preferred_radios_got_it</string>
+    <string name="key_information_press_got_it" translatable="false">key_information_press_got_it</string>
+    <string name="key_information_select_press_got_it" translatable="false">key_information_select_press_got_it</string>
+    <string name="key_toolbar_got_it" translatable="false">key_toolbar_got_it</string>
+    <string name="key_battery_optimization_press_got_it" translatable="false">key_battery_optimization_press_got_it</string>
+    <string name="key_pcm_mode" translatable="false">key_pcm_mode</string>
+    <string name="key_radio_name" translatable="false">radio_name</string>
+</resources>
